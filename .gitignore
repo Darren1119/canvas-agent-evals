@@ -1,0 +1,5 @@
+results/*.md
+!results/.gitkeep
+__pycache__/
+.DS_Store
+.env
